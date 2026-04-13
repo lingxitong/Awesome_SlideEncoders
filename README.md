@@ -28,17 +28,20 @@ Whole Slide Image Level Pretrained Encoder Models
 - **Paper:** https://www.nature.com/articles/s41591-025-03982-3
 - **Code:** https://github.com/mahmoodlab/TITAN
 
-### Madeleine [24]
-- **Backbone:** CONCHv1 [32]
+### Madeleine
 - **Type:** WSI slide encoder / representation model
-- **Summary:** A whole-slide representation method that builds on CONCHv1 to extract informative slide-level embeddings for pathology tasks.
+- **Summary:** Madeleine is a whole-slide representation method built on top of CONCHv1, aiming to extract informative slide-level embeddings for pathology tasks.
+- **Paper:** https://arxiv.org/abs/2408.02859
+- **Code:** https://github.com/mahmoodlab/MADELEINE
 
-### Feather [54]
-- **Backbone:** CONCHv1.5 [8]
+### Feather
 - **Type:** WSI slide encoder / representation model
-- **Summary:** A WSI representation framework based on CONCHv1.5, designed to learn robust and transferable slide-level features.
+- **Summary:** Feather is a WSI representation framework based on CONCHv1.5, designed to learn robust and transferable slide-level features.
+- **Paper:** https://arxiv.org/abs/2506.09022
+- **Code:** https://github.com/mahmoodlab/MIL-Lab
 
-### COBRA [29]
-- **Backbone:** Virchow2 [70]
+### COBRA
 - **Type:** WSI slide encoder / representation model
-- **Summary:** A whole-slide encoding framework that leverages Virchow2 to generate discriminative slide-level pathology representations.
+- **Summary:** COBRA is a whole-slide encoding framework that leverages Virchow2 to generate discriminative slide-level pathology representations.
+- **Paper:** https://arxiv.org/abs/2411.13623
+- **Code:** https://github.com/KatherLab/COBRA
